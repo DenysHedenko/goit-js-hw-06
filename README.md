@@ -1,1 +1,1 @@
-# goit-js-hw-06
+JavaScript HomeWork 6
